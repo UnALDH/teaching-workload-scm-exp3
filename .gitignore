@@ -1,0 +1,15 @@
+# Word 临时锁文件
+~$*.doc
+~$*.docx
+*.tmp
+
+# Visual Studio / ASP.NET 运行缓存
+bin/
+obj/
+*.suo
+*.user
+.vs/
+
+# 系统缓存文件
+Thumbs.db
+.DS_Store
